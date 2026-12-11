@@ -39,6 +39,13 @@ jobs:
       - name: Build project
         run: npm run build
 
+      - name: Verify hero image
+        run: |
+          echo "Checking generated image..."
+          ls -lh dist/images/
+          test -f dist/images/pneumaa-hero.png
+          echo "Hero image found in deployment build."
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
