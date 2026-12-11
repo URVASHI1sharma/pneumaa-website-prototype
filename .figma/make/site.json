@@ -1,0 +1,10 @@
+{
+  "description": "Discover Pneumaa Wellness Studio’s sound, movement, breathwork and mindfulness experiences, and connect with facilitators for personal, group or organisational sessions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
