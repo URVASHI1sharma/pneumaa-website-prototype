@@ -31,6 +31,7 @@ react(),
       figmaMakeKitPlugin({ storiesGlob: '/src/**/*.stories.{ts,tsx,js,jsx}' }),
       figmaLinkedPackageSourcemaps(),
     ],
+    base: '/pneumaa-website-prototype/',
     resolve: {
       alias: {
         '@': path.resolve(__dirname, './src'),

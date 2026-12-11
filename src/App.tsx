@@ -231,7 +231,7 @@ export default function App() {
           </div>
         </div>
         <div className="hero-image">
-          <img src="/images/pneumaa-hero.png" alt="A conceptual candlelit meditation scene" />
+          <img src={`${import.meta.env.BASE_URL}images/pneumaa-hero.png`} alt="A conceptual candlelit meditation scene" />
           <p>Conceptual wellness imagery</p>
         </div>
         <div className="hero-lilac" aria-hidden="true">
